@@ -54,7 +54,7 @@ cd test-project
 docker build -t my-web-app:latest .
 docker run -d -p 8080:80 my-web-app:latest
 ```
-compose
+compose:
 docker compose up -d
 
 ### Сервис доступен по адресу:
